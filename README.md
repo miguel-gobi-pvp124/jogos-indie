@@ -7,7 +7,7 @@
 <body>
 <p> atividade de seliga</p>
  <p>materia: educação digital</p>
-  <p>nome:Miguel Gobi Monteiro De Almeida</p>
+  <p>nome: Miguel Gobi Monteiro De Almeida</p>
   
   <h1>Jogos Indie</h1>
   
