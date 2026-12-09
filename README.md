@@ -2,15 +2,15 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>A Revolução dos Jogos Indie</title>
+  <title>Jogos Indie</title>
 </head>
 <body>
 
-  <h1>A Revolução dos Jogos Indie</h1>
+  <h1>Jogos Indie</h1>
 
-  <!-- ESPAÇO PARA SUA IMAGEM -->
+  
   <figure>
-    <img src="sua-imagem.jpg" alt="Descrição da imagem sobre jogos indie" width="600">
+    <img src="https://github.com/miguel-gobi-pvp124/jogos-indie/issues/1#issue-6901471509.jpg" alt="Descrição da imagem sobre jogos indie" width="600">
     <figcaption>esse jogo é 1 dos mias conhecidos nesse tipo de jogo.</figcaption>
   </figure>
 
