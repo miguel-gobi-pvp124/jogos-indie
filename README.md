@@ -8,7 +8,7 @@
 
   <h1>Jogos Indie</h1>
   
-  <p>Os <strong>jogos indie</strong> (independentes) são produções criadas por pequenos estúdios ou até por uma única pessoa, sem o financiamento de grandes editoras. Essa independência dá aos desenvolvedores total liberdade para experimentar ideias fora do padrão comercial.</p>
+  <p>Os <strong>jogos indie</strong> são produções criadas por pequenos estúdios ou até por uma única pessoa, sem o financiamento de grandes editoras. Essa independência dá aos desenvolvedores total liberdade para experimentar ideias fora do padrão comercial.</p>
 
   <h2>Por que eles fazem tanto sucesso?</h2>
 
