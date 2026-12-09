@@ -5,7 +5,10 @@
   
 </head>
 <body>
-
+<p> atividade de seliga</p>
+ <p>materia: educação digital</p>
+  <p>nome:Miguel Gobi Monteiro De Almeida</p>
+  
   <h1>Jogos Indie</h1>
   
   <p>Os <strong>jogos indie</strong> são produções criadas por pequenos estúdios ou até por uma única pessoa, sem o financiamento de grandes editoras. Essa independência dá aos desenvolvedores total liberdade para experimentar ideias fora do padrão comercial.</p>
