@@ -24,6 +24,7 @@
 
   <p>Jogos como <em>Hollow Knight</em>, <em>Celeste</em> e <em>Stardew Valley</em> provaram que um orçamento modesto não impede a criação de obras-primas. Hoje, o cenário indie é uma das maiores fontes de inovação da indústria dos videogames.</p>
 </span>
+<img width="596" height="335" alt="images" src="https://github.com/user-attachments/assets/cafd2e2c-e25e-489b-b52d-42b988b60cfe" />
 <img width="316" height="316" alt="Hollow_Knight_2026_cover_art" src="https://github.com/user-attachments/assets/8a038d8c-8a62-47f7-9b75-e529562f6f87" />
 </body>
 </html>
