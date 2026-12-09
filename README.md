@@ -5,7 +5,7 @@
   
 </head>
 <body>
-<p> atividade de seliga</p>
+<p> atividade de se liga</p>
  <p>materia: educação digital</p>
   <p>nome: Miguel Gobi Monteiro De Almeida</p>
   
